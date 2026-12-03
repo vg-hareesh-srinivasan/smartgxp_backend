@@ -6,7 +6,6 @@
   - `CalendarService.Application` — DTOs, `FluentValidation` validators, `ICalendarService` / `CalendarApplicationService`.
   - `CalendarService.Infrastructure` — EF Core + Npgsql (`CalendarDbContext` targeting `scheduler_manager.calendar` & `scheduler_manager.calendar_holiday`), `CalendarRepository`, IST timestamp & `CAL-YYYY-NNNN.001` ID generator.
   - `CalendarService.API` — `CalendarsController` (`api/v1/calendars`), RFC 7807 `ProblemDetails` global exception middleware, Swagger/OpenAPI, CORS, `/health` PostgreSQL check.
-- **Frontend (`src/`)**: React + TypeScript + Vite calling `src/api/calendarApi.ts` via `src/hooks/useCalendars.ts`.
 
 ---
 
@@ -50,14 +49,4 @@ dotnet run --project src/CalendarService.API
 
 ---
 
-## 3. Run the React Frontend
-Ensure `.env` (or `.env.local`) at the repository root has:
-```env
-VITE_API_BASE_URL=http://localhost:5032
-```
-Then run:
-```powershell
-npm install
-npm run dev
-```
-The Vite dev server runs at `http://localhost:5173`.
+er runs at `http://localhost:5173`.
